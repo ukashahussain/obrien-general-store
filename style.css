@@ -1,0 +1,167 @@
+/* ---------- GENERAL ---------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f8f8f8;
+}
+
+
+/* ---------- NAVBAR ---------- */
+
+.navbar {
+    background-color: #2e7d32;
+    color: white;
+    padding: 20px 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* ---------- HERO ---------- */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #e8f5e9;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #1b5e20;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.hero a {
+    display: inline-block;
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero a:hover {
+    background-color: #1b5e20;
+}
+
+
+/* ---------- CATEGORIES ---------- */
+
+.categories {
+    padding: 60px 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.categories h2 {
+    font-size: 32px;
+    color: #1b5e20;
+    margin-bottom: 35px;
+}
+
+.category-box {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.category-box div {
+    background-color: #f1f8f2;
+    width: 220px;
+    padding: 25px 20px;
+    border-radius: 8px;
+    border: 1px solid #d5e8d6;
+}
+
+.category-box h3 {
+    color: #2e7d32;
+    margin-top: 0;
+}
+
+.category-box p {
+    line-height: 1.5;
+}
+
+
+/* ---------- WHY US ---------- */
+
+.why-us {
+    padding: 60px 50px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.why-us h2 {
+    font-size: 32px;
+    color: #1b5e20;
+    margin-bottom: 35px;
+}
+
+.why-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.why-box div {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.why-box h3 {
+    color: #2e7d32;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    background-color: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
